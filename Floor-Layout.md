@@ -1,11 +1,5 @@
 This file covers what Variables inside of the floor section of a savefile file do.
 
-
-Credits:  
-Agod - Research, Testing.  
-Orio Prisco - Research, Programming.  
-HorizonSinistre - Research, Writing  
-  
 # The Architecture of the Facility
 -----------
 
