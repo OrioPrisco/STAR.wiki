@@ -27,22 +27,22 @@ Next is self-explanatory! It changes where you're going next...
 *    hub = 3
 *    excavation = 4
 *    archives = 5
-*    maintenance_system = 6
+*    maintenance\_system = 6
 *    bellows = 7
 *    sanctum = 8
 *    unknown = 9
-*    the_conduit = 10
+*    the\_conduit = 10
 *    temple = 11
 *    nowhere = 12
-*    d13_battle = 13
+*    d13\_battle = 13
 
 ## Challenger
 Changes the floor's Challenger.  
   
-They are named in this way "obj_NameOfTheChallenger"  
+They are named in this way "obj\_NameOfTheChallenger"  
   
 The names of the mini-bosses are actually put in the bestiary in small letters.  
-if you want Autodoc to spawn in a floor, you can change that value to "obj_autodoc"  
+if you want Autodoc to spawn in a floor, you can change that value to "obj\_autodoc"  
 Pretty much anything can be use here, not just challengers, but most regular enemies will fail to open the doors once defeated  
   
 THIS WILL NOT CHANGE WHO SHOWS UP IN THE SHOP.  
@@ -50,11 +50,11 @@ THIS WILL NOT CHANGE WHO SHOWS UP IN THE SHOP.
   
 Refers to how a floor is generated.  
   
-There are three possible map_gen:  
+There are three possible map\_gen:  
   
-* map_gen_normal  
-* map_gen_conduit  
-* map_gen_temple  
+* map\_gen\_normal  
+* map\_gen\_conduit  
+* map\_gen\_temple  
   
 The names are self-explanatory.   
   
@@ -87,10 +87,10 @@ If set to true, there is a chance a Shop will spawn on the generated floor.
   
 The list of bosses the floor is going to use to spawn the boss.  
 Each list has the respective boss of a floor.   
-Bosslist_3 has Fish, Devourer, ArmorTac and Leviathan  for example.  
+Bosslist\_3 has Fish, Devourer, ArmorTac and Leviathan  for example.  
   
   
-Goes from bosslist_1 min to bosslist_6 max.  
+Goes from bosslist\_1 min to bosslist\_6 max.  
 ## Miniboss  
   
 Doesn't actually change the miniboss but changes the room of the miniboss.  
