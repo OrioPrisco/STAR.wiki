@@ -1,0 +1,23 @@
+This file covers the specifics of the data types used in the savefile.
+
+# Data types
+-----------
+
+
+## Color
+
+Technically stored as a double precision floating point number, but displayed as a hex number by the tool  
+A color is stored as 3 numbers, the red blue and green channel.  
+the format is   
+0xGGGGGGGGGGCC3F  
+  
+where G denotes garbage, changing these will have no effect  
+CC denotes the intensity of the channel in hexadecimal (base16). goes from 00 to FF  
+3F the value 3F, if not present the channel will be considered as 00  
+  
+for example to make the backround a bright yellow (0xFFFF00)  
+```
+"background color r": "0x000000000000FF2F",
+"background color g": "0x000000000000FF2F",
+"background color b": "0x0000000000000000",
+```
