@@ -1,0 +1,106 @@
+This file covers what Variables inside of the floor section of a savefile file do.
+
+
+Credits:  
+Agod - Research, Testing.  
+Orio Prisco - Research, Programming.  
+HorizonSinistre - Research, Writing  
+  
+# The Architecture of the Facility
+-----------
+
+## Difficult  
+Goes from 1.0 (Excavation difficulty) to 8.0 (Nowhere difficulty.). Can go Higher!  
+-Changes floor size  
+-Changes scrap dropped by enemies  
+-Changes the cost in shops  
+-Changes microcore difficulty  
+-Changes temple tier  
+-Changes the enemies difficulty in temple.  
+
+
+## Previous and Next:
+Refers to the previous floor to the one you're modifying. If Archives refer 4, that means  
+the previous floor was Excavation.  
+Next is self-explanatory! It changes where you're going next...  
+*    tutorial = 2
+*    hub = 3
+*    excavation = 4
+*    archives = 5
+*    maintenance_system = 6
+*    bellows = 7
+*    sanctum = 8
+*    unknown = 9
+*    the_conduit = 10
+*    temple = 11
+*    nowhere = 12
+*    d13_battle = 13
+
+## Challenger
+Changes the floor's Challenger.  
+  
+They are named in this way "obj_NameOfTheChallenger"  
+  
+The names of the mini-bosses are actually put in the bestiary in small letters.  
+if you want Autodoc to spawn in a floor, you can change that value to "obj_autodoc"  
+Pretty much anything can be use here, not just challengers, but most regular enemies will fail to open the doors once defeated  
+  
+THIS WILL NOT CHANGE WHO SHOWS UP IN THE SHOP.  
+## Map:  
+  
+Refers to how a floor is generated.  
+  
+There are three possible map_gen:  
+  
+* map_gen_normal  
+* map_gen_conduit  
+* map_gen_temple  
+  
+The names are self-explanatory.   
+  
+## Vault
+ 0 = False, 1 = True  
+  
+If set to true, there is a chance a Vault will spawn on the generated floor.  
+## Weapon:  
+0 = False, 1 = True  
+  
+If set to true, spawns a weapon on your floor guaranteed.   
+Exception is made if you are using the chaos ship.  
+## Special  
+0 = False, 1 = True  
+  
+If set to true, spawns a special secret room on the floor.  
+## Secret  
+0 = False, 1 = True  
+  
+If set to true, spawns a secret room somewhere on the floor.  
+## Upgrade  
+0 = False, 1 = True  
+  
+If set to true, spawns an upgrade terminal on your floor guaranteed.  
+## Shop  
+0 = false, 1 = true  
+  
+If set to true, there is a chance a Shop will spawn on the generated floor.  
+## Bosslist  
+  
+The list of bosses the floor is going to use to spawn the boss.  
+Each list has the respective boss of a floor.   
+Bosslist_3 has Fish, Devourer, ArmorTac and Leviathan  for example.  
+  
+  
+Goes from bosslist_1 min to bosslist_6 max.  
+## Miniboss  
+  
+Doesn't actually change the miniboss but changes the room of the miniboss.  
+  
+ranges from "rooms/miniboss1.roo" to "rooms/miniboss6.roo"  
+You can even use custom advanced geomancy roompacks !  
+## Miniboss amount  
+  
+Changes the number of mini-bosses you have to beat in order to fight the Boss.  
+
+Negative values act like 0.  
+The game may fail to generate the required number of minibosses if the value is set too high.
+  
