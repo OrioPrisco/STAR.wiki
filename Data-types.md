@@ -21,3 +21,14 @@ for example to make the backround a bright yellow (0xFFFF00)
 "background color g": "0x000000000000FF2F",
 "background color b": "0x0000000000000000",
 ```
+
+## Room file
+
+A file with the `.roo` extension. Contains rooms for the game to generate  
+Can be edited using [Advanced Geomancy](https://snakeblock.itch.io/advanced-geomancy)
+
+
+## Boolean
+
+a True or false value.
+0 = false, 1 = true  
