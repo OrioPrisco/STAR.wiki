@@ -32,3 +32,9 @@ Can be edited using [Advanced Geomancy](https://snakeblock.itch.io/advanced-geom
 
 a True or false value.
 0 = false, 1 = true  
+
+## Sprite
+
+Sprite names start with `spr_`. You can use something like [Undertale Mod Tool](https://github.com/UnderminersTeam/UndertaleModTool) to extract all the sprites.  
+While you technically can repace wny sprite wit hany other, if the sprite does not have enough animation frames the game will crash when trying to display the missing animation frame.  
+`spr_kleines` is a nice one to use, it has 7 animations frames, and who doesn't love kleines.  
