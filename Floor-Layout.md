@@ -74,28 +74,28 @@ There are three possible map\_gen:
 The names are self-explanatory.   
   
 ## Vault
- 0 = False, 1 = True  
+ [Boolean](Data-types#boolean)
   
 If set to true, there is a chance a Vault will spawn on the generated floor.  
 ## Weapon:  
-0 = False, 1 = True  
+[Boolean](Data-types#boolean)
   
 If set to true, spawns a weapon on your floor guaranteed.   
 Exception is made if you are using the chaos ship.  
 ## Special  
-0 = False, 1 = True  
+[Boolean](Data-types#boolean)
   
 If set to true, spawns a special secret room on the floor.  
 ## Secret  
-0 = False, 1 = True  
+[Boolean](Data-types#boolean)
   
 If set to true, spawns a secret room somewhere on the floor.  
 ## Upgrade  
-0 = False, 1 = True  
+[Boolean](Data-types#boolean)
   
 If set to true, spawns an upgrade terminal on your floor guaranteed.  
 ## Shop  
-0 = false, 1 = true  
+[Boolean](Data-types#boolean)
   
 If set to true, there is a chance a Shop will spawn on the generated floor.  
 ## Bosslist  
@@ -108,10 +108,9 @@ Bosslist\_3 has Fish, Devourer, ArmorTac and Leviathan  for example.
 Goes from bosslist\_1 min to bosslist\_6 max.  
 ## Miniboss  
   
-Doesn't actually change the miniboss but changes the room of the miniboss.  
+Path to a [Room File](Data-types#room-file). Miniboss rooms will be generated using that file.
   
 ranges from "rooms/miniboss1.roo" to "rooms/miniboss6.roo"  
-You can even use custom advanced geomancy roompacks !  
 ## Miniboss amount  
   
 Changes the number of mini-bosses you have to beat in order to fight the Boss.  
