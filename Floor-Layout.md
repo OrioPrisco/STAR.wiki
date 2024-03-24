@@ -38,7 +38,7 @@ Changes the appearance of breakable blocks
 
 The [sprites](Data-type#sprite) to use for background props  
 
-intended values are `spr_props[0-6]` with 0 being excavations  
+intended values are `spr_props[1-6]` with 1 being excavations  
 `spr_props_temple` is used for the temple  
 
 ## Difficult  
