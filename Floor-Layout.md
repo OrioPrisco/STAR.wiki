@@ -3,9 +3,6 @@ This file covers what Variables inside of the floor section of a savefile file d
 # The Architecture of the Facility
 -----------
 
-## Fragile  
-
-Changes the appearance of breakable blocks  
 
 ## Background color
 
@@ -15,6 +12,27 @@ The [color](Data-types#color) of the background
 
 The [colors](Data-types#color) of certain elements like the upgrade troves  
 Those items use 2 colors, typically the same colors but with slightly different shades  
+
+## Previous, Next and index:
+Previous refers to the previous floor to the one you're modifying. If Archives refer 4, that means the previous floor was Excavation. Changing this has no effect.
+Index refers to the current floor. Changing this has no effect.
+Next is self-explanatory! It changes where you're going next...  
+*    tutorial = 2
+*    hub = 3
+*    excavation = 4
+*    archives = 5
+*    maintenance\_system = 6
+*    bellows = 7
+*    sanctum = 8
+*    unknown = 9
+*    the\_conduit = 10
+*    temple = 11
+*    nowhere = 12
+*    d13\_battle = 13
+
+## Fragile  
+
+Changes the appearance of breakable blocks  
 
 ## Prop
 
@@ -32,24 +50,6 @@ Goes from 1.0 (Excavation difficulty) to 8.0 (Nowhere difficulty.). Can go Highe
 -Changes microcore difficulty  
 -Changes temple tier  
 -Changes the enemies difficulty in temple.  
-
-
-## Previous and Next:
-Refers to the previous floor to the one you're modifying. If Archives refer 4, that means  
-the previous floor was Excavation.  
-Next is self-explanatory! It changes where you're going next...  
-*    tutorial = 2
-*    hub = 3
-*    excavation = 4
-*    archives = 5
-*    maintenance\_system = 6
-*    bellows = 7
-*    sanctum = 8
-*    unknown = 9
-*    the\_conduit = 10
-*    temple = 11
-*    nowhere = 12
-*    d13\_battle = 13
 
 ## Challenger
 Changes the floor's Challenger.  
