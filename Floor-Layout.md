@@ -36,11 +36,10 @@ Changes the appearance of breakable blocks
 
 ## Prop
 
-The sprites to use for background props  
+The [sprites](Data-type#sprite) to use for background props  
 
 intended values are `spr_props[0-6]` with 0 being excavations  
 `spr_props_temple` is used for the temple  
-Technically other sprites can be used (such as `spr_kleines`)  
 
 ## Difficult  
 Goes from 1.0 (Excavation difficulty) to 8.0 (Nowhere difficulty.). Can go Higher!  
