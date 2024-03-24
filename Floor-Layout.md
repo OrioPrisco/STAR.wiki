@@ -41,6 +41,11 @@ The [sprites](Data-type#sprite) to use for background props
 intended values are `spr_props[1-6]` with 1 being excavations  
 `spr_props_temple` is used for the temple  
 
+## Exhaust
+
+The [sprites](Data-type#sprite) to use for exhaust block, also known as fire blocks.  
+intended values are `spr_fireblock[1-6]` with 1 being excavations  
+
 ## Difficult  
 Goes from 1.0 (Excavation difficulty) to 8.0 (Nowhere difficulty.). Can go Higher!  
 -Changes floor size  
@@ -110,7 +115,21 @@ Goes from bosslist\_1 min to bosslist\_6 max.
 Path to a [Room File](Data-types#room-file). Miniboss rooms will be generated using that file.
   
 ranges from "rooms/miniboss1.roo" to "rooms/miniboss6.roo"  
+
+## Layout
+
+Path to a [Room File](Data-type/#room-file). Regular rooms will be generated using that file.  
+  
+ranges from "rooms/rooms1.roo" to "rooms/rooms6.roo"  
+
+## Danger Layout
+
+Path to a [Room File](Data-type/#room-file). Danger rooms will be generated using that file.  
+  
+ranges from "rooms/danger/danger1.roo" to "rooms/danger/danger6.roo"  
+
 ## Miniboss amount  
+
   
 Changes the number of mini-bosses you have to beat in order to fight the Boss.  
 
