@@ -14,8 +14,8 @@ The [colors](Data-types#color) of certain elements like the upgrade troves
 Those items use 2 colors, typically the same colors but with slightly different shades  
 
 ## Previous, Next and index:
-Previous refers to the previous floor to the one you're modifying. If Archives refer 4, that means the previous floor was Excavation. Changing this has no effect.
-Index refers to the current floor. Changing this has no effect.
+Previous refers to the previous floor to the one you're modifying. If Archives refer 4, that means the previous floor was Excavation. Changing this has no effect.  
+Index refers to the current floor. Changing this has no effect.  
 Next is self-explanatory! It changes where you're going next...  
 *    tutorial = 2
 *    hub = 3
@@ -32,7 +32,7 @@ Next is self-explanatory! It changes where you're going next...
 
 ## Name index
 
-This controls the name that is displayed at the beginning of the floor
+This controls the name that is displayed at the beginning of the floor  
 
 *   'excavation' = 1
 *   'archives' = 2
