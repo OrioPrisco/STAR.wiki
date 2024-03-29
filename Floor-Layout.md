@@ -88,6 +88,16 @@ intended values are `spr_bg_3[ /b-f/temple]` with no suffix (`spr_bg_3`) being e
 The conduit uses `spr_nothing`, which is empty.  
 Color is determined by the [Background color](#background-color)  
 
+## Door
+
+The [sprites](Data-type#sprite) to use for doors.  
+intended values are `spr_lock[ /_2-_6/_temple]` with `spr_lock` being excavations and `spr_lock_2` being archives  
+
+## Lantern
+
+The [sprites](Data-type#sprite) to use for lanterns.  
+intended values are `spr_lantern[ /_2-_6/_temple]` with `spr_lantern` being excavations and `spr_lantern_2` being archives  
+
 ## Floor
 
 The [sprites](Data-type#sprite) to use for wall tiles.  
@@ -176,6 +186,11 @@ ranges from "rooms/rooms1.roo" to "rooms/rooms6.roo"
 Path to a [Room File](Data-type/#room-file). Danger rooms will be generated using that file.  
   
 ranges from "rooms/danger/danger1.roo" to "rooms/danger/danger6.roo"  
+
+## Music
+
+Controls which music plays on the floor. Uses the names of the .ogg files in the game's folder, without the .ogg extension  
+ex: `snd_blessing`
 
 ## Miniboss amount  
 
