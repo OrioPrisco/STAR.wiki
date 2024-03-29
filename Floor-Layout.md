@@ -30,6 +30,21 @@ Next is self-explanatory! It changes where you're going next...
 *    nowhere = 12
 *    d13\_battle = 13
 
+## Name index
+
+This controls the name that is displayed at the beginning of the floor
+
+*   'excavation' = 1
+*   'archives' = 2
+*   'maintenance system' = 3
+*   'bellows' = 4
+*   'sanctum' = 5
+*   '???' = 6 (aka unknown)
+*   'conduit' = 7 (nothing is displayed)
+*   'temple' = 8
+*   'nowhere' = 9
+
+
 ## Fragile  
 
 Changes the appearance of breakable blocks  
@@ -109,6 +124,7 @@ There are three possible map\_gen:
 * map\_gen\_temple  
   
 The names are self-explanatory.   
+Due to the way the temple works, many of the properties (mostly sprites) are hardcoded for each branch, but the rooms not in a branch, like shops or the starting room, do use the properties in the floor data  
   
 ## Vault
  [Boolean](Data-types#boolean)
