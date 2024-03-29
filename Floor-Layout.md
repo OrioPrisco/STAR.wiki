@@ -38,13 +38,12 @@ Changes the appearance of breakable blocks
 
 The [sprites](Data-type#sprite) to use for background props  
 
-intended values are `spr_props[1-6]` with 1 being excavations  
-`spr_props_temple` is used for the temple  
+intended values are `spr_props[1-6/temple]` with 1 being excavations  
 
 ## Exhaust
 
 The [sprites](Data-type#sprite) to use for exhaust block, also known as fire blocks.  
-intended values are `spr_fireblock[1-6]` with 1 being excavations  
+intended values are `spr_fireblock[1-6/temple]` with 1 being excavations  
 
 ## Difficult  
 Goes from 1.0 (Excavation difficulty) to 8.0 (Nowhere difficulty.). Can go Higher!  
