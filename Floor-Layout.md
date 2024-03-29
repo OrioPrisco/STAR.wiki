@@ -45,6 +45,40 @@ intended values are `spr_props[1-6/temple]` with 1 being excavations
 The [sprites](Data-type#sprite) to use for exhaust block, also known as fire blocks.  
 intended values are `spr_fireblock[1-6/temple]` with 1 being excavations  
 
+# Decal up & down
+
+The [sprites](Data-type#sprite) to use for decorations (candles, skulls, chains ...)  
+intended values are `spr_decal_[up/down][1-4/temple]` with 1 being excavations  
+sanctum and ??? use the same decorations as bellows.  
+
+## Giant block
+
+The [sprites](Data-type#sprite) to use for 3x3 blocks.  
+intended values are `spr_giantblock[1-6/temple]` with 1 being excavations  
+
+## Big  block
+
+The [sprites](Data-type#sprite) to use for 2x2 blocks.  
+intended values are `spr_bigblock[1-6/temple]` with 1 being excavations  
+
+## Obstacle
+
+The [sprites](Data-type#sprite) to use for tall accent blocks.  
+intended values are `spr_obstacle[1-6/temple]` with 1 being excavations  
+
+## Background
+
+The [sprites](Data-type#sprite) to use for the background.  
+intended values are `spr_bg_3[ /b-f/temple]` with no suffix (`spr_bg_3`) being excavations, and suffix `b` being archives  
+The conduit uses `spr_nothing`, which is empty.  
+Color is determined by the [Background color](#background-color)  
+
+## Floor
+
+The [sprites](Data-type#sprite) to use for wall tiles.  
+intended values are `spr_floor_[mask/b-e/temple]` with mask `being` excavations, and suffix 'b' being archives  
+The conduit uses `spr_blackblock`, which is completely black.  
+
 ## Difficult  
 Goes from 1.0 (Excavation difficulty) to 8.0 (Nowhere difficulty.). Can go Higher!  
 -Changes floor size  
