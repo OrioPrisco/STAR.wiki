@@ -37,8 +37,9 @@ a True or false value.
 
 Sprite names start with `spr_`. You can use something like [Undertale Mod Tool](https://github.com/UnderminersTeam/UndertaleModTool) to extract all the sprites.  
 While you technically can repace wny sprite wit hany other, if the sprite does not have enough animation frames the game will crash when trying to display the missing animation frame.  
+`spr_kleines` is a nice one to use, it has 7 animations frames, and who doesn't love kleines.  
+  
 For floor specific sprites, they are typically called `spr_SPRITENAME` and then a unique identifier, 1 through 6 for the regular floors, or temple for the temple. However the temple has many variations, hot cold wet pure(holy).  
 the `spr_eatr` rooms use `spr_floor_spreatr` for the wall tiles, but otherwise reuse temple sprites  
 ex:  `spr_giantblock1` for excavation, `spr_giantblock_temple` for normal temple, `spr_giantblock_temple_cold` for the icy path of the temple  
 The conduit and ??? usually share the same sprites, with suffix 6, and nowhere does not have info for sprites, because each room as it's own theme  
-`spr_kleines` is a nice one to use, it has 7 animations frames, and who doesn't love kleines.  
