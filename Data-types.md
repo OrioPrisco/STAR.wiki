@@ -17,8 +17,8 @@ CC denotes the intensity of the channel in hexadecimal (base16). goes from 00 to
   
 for example to make the backround a bright yellow (0xFFFF00)  
 ```
-"background color r": "0x000000000000FF2F",
-"background color g": "0x000000000000FF2F",
+"background color r": "0x000000000000FF3F",
+"background color g": "0x000000000000FF3F",
 "background color b": "0x0000000000000000",
 ```
 
