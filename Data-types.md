@@ -36,7 +36,10 @@ a True or false value.
 ## Enum
 
 Stored as a double precision floating point number but displayed as a string for convenience.  
-A complete list of known values can be found in the file `enum.py`.
+A complete list of known values can be found in the file `enum.py`.  
+  
+Due to technical limitations, spaces cannot be used, they are replaced by underscores.  The name cannot start with a number.  
+for example "13 leaf clover" is represented as `_13_leaf_clover`
 
 ## Sprite
 
