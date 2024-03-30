@@ -104,6 +104,11 @@ The [sprites](Data-types#sprite) to use for wall tiles.
 intended values are `spr_floor_[mask/b-e/temple]` with mask `being` excavations, and suffix 'b' being archives  
 The conduit uses `spr_blackblock`, which is completely black.  
 
+## Moveblock
+
+A number controlling which sprites to use for the moving blocks.
+Goes from 1 to 6, with 1 being excavation.
+
 ## Difficult  
 Goes from 1.0 (Excavation difficulty) to 8.0 (Nowhere difficulty.). Can go Higher!  
 -Changes floor size  
