@@ -33,6 +33,11 @@ Can be edited using [Advanced Geomancy](https://snakeblock.itch.io/advanced-geom
 a True or false value.
 0 = false, 1 = true  
 
+## Enum
+
+Stored as a double precision floating point number but displayed as a string for convenience.  
+A complete list of known values can be found in the file `enum.py`.
+
 ## Sprite
 
 Sprite names start with `spr_`. You can use something like [Undertale Mod Tool](https://github.com/UnderminersTeam/UndertaleModTool) to extract all the sprites.  
