@@ -171,6 +171,43 @@ Influences your rank on the result screen.
 
 A [Boolean](Data-types#boolean)  
 Whether loops are enabled or not.  
+The cartridge `err_integer_overflow` is actually what controls being able to reach database and loop. The reason for this value's existance escapes us all.  
+
+## Current Loop
+
+The current loop number.  
+If not zero it will be displayed on the pausee screen.  
+If not zero the cartridge `err_integer_overflow` is not required to loop.  
+
+## Chaos Mode
+
+A [Boolean](Data-types#boolean)  
+If true enables chaos ship's random weapon mode.  
+Does not prevent weapons from spawning (Although picking them up will just be an ammo refill as it will immediatly get randomized).  
+
+## Sword Mode
+
+A [Boolean](Data-types#boolean)  
+If true makes all weapons that appears swords, as if you were playing overlord.  
+
+## No Normal weapons
+
+A [Boolean](Data-types#boolean)  
+If true makes normal weapons not spawn.  
+This is used for skully and chaos ship.  
+
+## No Bombs
+
+A [Boolean](Data-types#boolean)  
+If true disables Bombs.  
+Therre is still a way to make bombs appear but they will be scrappd for debris.  
+
+## Skully Mode
+
+A [Boolean](Data-types#boolean)  
+If True generated weapons will be skully type weapons.  
+Also changes the rewards obtained from defeating a boss.  
+If [No normal weapons](#no-normal-weapoms) is not true, then regular weapons will appear in shops/secret rooms, and will act weirdly.  
 
 ## Renegade Weapon deal active
 TODO
