@@ -117,6 +117,7 @@ Goes from 1.0 (Excavation difficulty) to 8.0 (Nowhere difficulty.). Can go Highe
 -Changes microcore difficulty  
 -Changes temple tier  
 -Changes the enemies difficulty in temple.  
+-Changes the appearance of the pause screen.  
 
 ## Challenger
 Changes the floor's Challenger.  
