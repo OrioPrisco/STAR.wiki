@@ -274,7 +274,7 @@ Note that specific curses are keywords, and the curse only makes the weapon uneq
 A list of [enums](Data-types#enum)  
 The keywords on your weapon.  
 Curses are keywords.  
-Some keywords ar only meant for certain weapons and may not work properly on other weapons.  
+Some keywords are only meant for certain weapons and may not work properly on other weapons.  
 
 ## Renegade Weapon deal active
 TODO
