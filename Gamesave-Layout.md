@@ -212,8 +212,16 @@ If [No normal weapons](#no-normal-weapoms) is not true, then regular weapons wil
 ## Basic weapon
 
 A [Boolean](Data-types#boolean)  
-If true ammo will be consumed, and when it reaches 0 you will go back to the peashooter.  
-If set to false, the weapon field will modify your peashooter, However switching to a weapon and back to peashooter resets it.  
+If true:
+* ammo will be consumed, and when it reaches 0 you will go back to the peashooter.  
+* ammo is displayed as the infinity symbol
+* the character portrait is shown instead of the weapon type
+* the weapon cannot be blessed
+* crates cannot be opened
+
+In general, it acts like a peashooter.  
+
+If set to true, the weapon field will modify your peashooter, However switching to a weapon and back to peashooter resets it.  
 
 Note that the peashooter doesn't use all fields, The weapon exclusive fields have odd values when using the peashooter. If you desire to make your own weapon, do not forget to use sane values for those fields.  
 
