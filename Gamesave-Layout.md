@@ -218,6 +218,7 @@ If true:
 * the character portrait is shown instead of the weapon type
 * the weapon cannot be blessed
 * crates cannot be opened
+...  
 
 In general, it acts like a peashooter.  
 
@@ -275,6 +276,32 @@ A list of [enums](Data-types#enum)
 The keywords on your weapon.  
 Curses are keywords.  
 Some keywords are only meant for certain weapons and may not work properly on other weapons.  
+You can have more than 4 keywords ! Go crazy !  
+
+## Keyword count
+
+The number of keywords on your weapon.  
+Once it reaches 4, keyword stones can no longer add a keyword.  
+However keyword stones cannot be fooled by setting this lower than the real count.  
+If lower than the actual count, some keywords will not appear on the pause screen, but they will still be active.  
+
+## Available keywords
+
+A list of [enums](Data-types#enum)  
+The keywords you can obtain by using a keyword stone.  
+If a keyword stone tries to present a choice and this list is empty, the game will crash !  
 
 ## Renegade Weapon deal active
-TODO
+
+A [Boolean](Data-types#boolean)  
+If true the floor's starting room will spawn the gun stored in the renegade weapon fields.  
+
+## Renegade Weapon starting room id ?
+
+Changes the floor's starting room if [Renegade Weapon deal active](#renegade-weapon-deal-active) is true.  
+`248` Is the normal starting room.  
+You can use other values but results are very unstanle and will probably crash.  
+
+## Renegade Weapon fields
+
+All the renegade weapon fields are the same as the regular weapon fields.  
