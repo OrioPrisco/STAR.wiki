@@ -209,5 +209,64 @@ If True generated weapons will be skully type weapons.
 Also changes the rewards obtained from defeating a boss.  
 If [No normal weapons](#no-normal-weapoms) is not true, then regular weapons will appear in shops/secret rooms, and will act weirdly.  
 
+## Basic weapon
+
+A [Boolean](Data-types#boolean)  
+If true ammo will be consumed, abd when it reaches 0 you will go back to the peashooter.  
+If set to false, the weapon field will modify your peashooter, However switching to a weapon and back to peashooter resets it.  
+
+Note that the peashooter doesn't use all fields, The weapon exclusive fields have odd values when using the peashooter. If you desire to make your own weapon, do not forget to use sane values for those fields.  
+
+## Weapon
+
+An [enum](Data-types#enum)  
+The type of the projectile you shoot.  
+Affects the peashooter.  
+
+## Weapon name
+
+The name of the weapon you wield.  
+Sadly this field is useless, you cannot change the name of your weapon.  
+
+## Weapon Damage
+
+The damage dealt by your weapon.  
+Applies to the peashooter as well.  
+
+## Ammo divisor
+
+The amount of ammo consumed by shooting your weapon.  
+A value of 1 will give you 500 shots at 100% ammo multiplier.  
+The peashooter doesn't use this field, and it's default value is 0, which you can leave as is, but it will give you infinite ammo and have some odd interactions, notably with crates.  
+
+
+## Projectile Speed
+
+The speed of the projectiles you shoot.  
+Applies to the peashooter as well.  
+
+## Firerate
+
+The amount of frames you need to wait to shoot again.  
+Applies to the peashooter as well.  
+
+## Clip size
+
+The amount of shots you can take before needing to reload.  
+Applies to the peashooter as well.  
+
+## Blessing/curse
+
+An [enum](Data-types#enum)  
+Whether your weapon is blessed, cursed, or normal.  
+Note that specific curses are keywords, and the curse only makes the weapon unequippable and break on it's own.  
+
+## Keywords
+
+A list of [enums](Data-types#enum)  
+The keywords on your weapon.  
+Curses are keywords.  
+Some keywords ar only meant for certain weapons and may not work properly on other weapons.  
+
 ## Renegade Weapon deal active
 TODO
