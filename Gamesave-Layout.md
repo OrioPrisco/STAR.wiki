@@ -284,6 +284,7 @@ The number of keywords on your weapon.
 Once it reaches 4, keyword stones can no longer add a keyword.  
 However keyword stones cannot be fooled by setting this lower than the real count.  
 If lower than the actual count, some keywords will not appear on the pause screen, but they will still be active.  
+If Higher than the actual count, the pause screen will crash rendering a nonexistant keyword.  
 
 ## Available keywords
 
