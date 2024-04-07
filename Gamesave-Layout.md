@@ -306,3 +306,16 @@ You can use other values but results are very unstanle and will probably crash.
 ## Renegade Weapon fields
 
 All the renegade weapon fields are the same as the regular weapon fields.  
+
+## Jukebox musics
+
+The list of unlocked music in the jukebox.  
+
+## Floors Data
+
+See [Floor Layout](Floor-Layout)  
+Note That nowhere lacks some fields present in other floors, andhas generally weird values.  
+
+## Skully Weapon Data
+
+See [Skully Weapom](Skully-Weapon)  
