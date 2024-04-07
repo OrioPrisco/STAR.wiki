@@ -1,4 +1,9 @@
-This file covers what Variables inside of the floor section of a savefile file do.
+This file covers what Variables inside of the floor section of a savefile file do.  
+  
+Note that unlike other fields in the savefile, these fields are totally unchecked, because I, OrioPrisco, didn't bother doing it as of writing this.  
+You can remove them or put a string instead of a number, and this tool will not complain whatsoever.  
+The only thins done here is ocnverting colors from floating point numbers to a more bearable format, and back.  
+The game however might be more picky with what it accepts, beware.  
 
 # The Architecture of the Facility
 -----------
