@@ -9,7 +9,7 @@ Influences the size of the aoe damage on bullet impact.
 
 ## Pierce
 
-The amount of ennemies that yor bullet can pass through.  
+The amount of enemies that your bullet can pass through.  
 
 ## Rune count
 
