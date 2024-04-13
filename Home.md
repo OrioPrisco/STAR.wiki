@@ -12,7 +12,7 @@ To use the website, you can either upload your gamesave.d13 with the upload butt
 It will then be loadded in the editor when you can edit it.  
 If you wish to use another text editor you can download the file as a json and reupload back the json once you are done editing.  
 When you are don editing download the modified file as .d13 and replace your gamesave.d13.  
-You do not need to restart the game yo load this newfile, you just need to go to the title screen.  
+You do not need to restart the game to load this newfile, you just need to go to the title screen.  
 Errors and warnings will show up below the editor, you can click on them to reveal more information.  
 Note that the website won't prevent you from uploading/downloading json with errors in them but you will not be able to download them as .d13.
 
