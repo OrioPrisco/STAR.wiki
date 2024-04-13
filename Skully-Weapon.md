@@ -23,7 +23,7 @@ Damage multiplier.
 
 ## Homing
 
-The strength of the homigne ffect applied to your bullets.  
+The strength of the homing ffect applied to your bullets.  
 
 ## Thunder cd
 
