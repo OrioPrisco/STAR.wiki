@@ -307,7 +307,7 @@ You can use other values but results are very unstanle and will probably crash.
 
 All the renegade weapon fields are the same as the regular weapon fields.  
 
-## Jukebox musics
+## Jukebox music
 
 The list of unlocked music in the jukebox.  
 
