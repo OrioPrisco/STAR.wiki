@@ -176,7 +176,7 @@ The cartridge `err_integer_overflow` is actually what controls being able to rea
 ## Current Loop
 
 The current loop number.  
-If not zero it will be displayed on the pausee screen.  
+If not zero it will be displayed on the pause screen.  
 If not zero the cartridge `err_integer_overflow` is not required to loop.  
 
 ## Chaos Mode
@@ -200,7 +200,7 @@ This is used for skully and chaos ship.
 
 A [Boolean](Data-types#boolean)  
 If true disables Bombs.  
-Therre is still a way to make bombs appear but they will be scrappd for debris.  
+There is still a way to make bombs appear but they will be scrapped for debris.  
 
 ## Skully Mode
 
