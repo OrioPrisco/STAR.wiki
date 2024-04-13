@@ -44,7 +44,7 @@ for example "13 leaf clover" is represented as `_13_leaf_clover`
 ## Sprite
 
 Sprite names start with `spr_`. You can use something like [Undertale Mod Tool](https://github.com/UnderminersTeam/UndertaleModTool) to extract all the sprites.  
-While you technically can repace wny sprite wit hany other, if the sprite does not have enough animation frames the game will crash when trying to display the missing animation frame.  
+While you technically can repace any sprite with any other, if the sprite does not have enough animation frames the game will crash when trying to display the missing animation frame.  
 `spr_kleines` is a nice one to use, it has 7 animations frames, and who doesn't love kleines.  
   
 For floor specific sprites, they are typically called `spr_SPRITENAME` and then a unique identifier, 1 through 6 for the regular floors, or temple for the temple. However the temple has many variations, hot cold wet pure(holy).  
