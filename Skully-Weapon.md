@@ -32,7 +32,7 @@ The frequency at which you shoot additinal thunderhead shots.
 ## Sprite
 
 The [sprites](Data-types#sprite) to use for bullets.  
-The size and shape of the sprite influences collision with ennemies but not terrain.  
+The size and shape of the sprite influences collision with enemies but not terrain.  
 
 ## Longload mod
 
@@ -69,7 +69,7 @@ The amount of times your bullet can bounce on walls.
 
 ## Static
 
-if non zero, shooting an ennemy will create arc of electricity with a nearby ennemy.  
+if non zero, shooting an enemy will create arc of electricity with a nearby enemy.  
 
 ## Velocity Mod
 
