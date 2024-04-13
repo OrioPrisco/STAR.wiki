@@ -314,7 +314,7 @@ The list of unlocked music in the jukebox.
 ## Floors Data
 
 See [Floor Layout](Floor-Layout)  
-Note That nowhere lacks some fields present in other floors, andhas generally weird values.  
+Note that nowhere lacks some fields present in other floors, andhas generally weird values.  
 
 ## Skully Weapon Data
 
