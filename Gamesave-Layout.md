@@ -4,7 +4,7 @@ Many values are not yet known, It is not recommended you modify those as the eff
 Especially do not mess with the first few lines, those DEFINITELY affect your permanent savedata.  
 It is HIGHLY recommended you backup your savedata and that you do not load gamesaves from previous runs or other people.  
 
-# The Schema of the Databse
+# The Schema of the Database
 -----------
 
 ## Ship
