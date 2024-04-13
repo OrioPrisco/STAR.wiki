@@ -176,7 +176,7 @@ The cartridge `err_integer_overflow` is actually what controls being able to rea
 ## Current Loop
 
 The current loop number.  
-If not zero it will be displayed on the pause screen.  
+If not zero it will be displayed on the info screen.  
 If not zero the cartridge `err_integer_overflow` is not required to loop.  
 
 ## Chaos Mode
@@ -283,8 +283,8 @@ You can have more than 4 keywords ! Go crazy !
 The number of keywords on your weapon.  
 Once it reaches 4, keyword stones can no longer add a keyword.  
 However keyword stones cannot be fooled by setting this lower than the real count.  
-If lower than the actual count, some keywords will not appear on the pause screen, but they will still be active.  
-If Higher than the actual count, the pause screen will crash rendering a nonexistant keyword.  
+If lower than the actual count, some keywords will not appear on the info screen, but they will still be active.  
+If Higher than the actual count, the info screen will crash rendering a nonexistant keyword.  
 
 ## Available keywords
 
