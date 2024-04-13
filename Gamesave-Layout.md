@@ -207,7 +207,7 @@ There is still a way to make bombs appear but they will be scrapped for debris.
 A [Boolean](Data-types#boolean)  
 If True generated weapons will be skully type weapons.  
 Also changes the rewards obtained from defeating a boss.  
-If [No normal weapons](#no-normal-weapoms) is not true, then regular weapons will appear in shops/secret rooms, and will act weirdly.  
+If [No normal weapons](#no-normal-weapons) is not true, then regular weapons will appear in shops/secret rooms, and will act weirdly.  
 
 ## Basic weapon
 
@@ -318,4 +318,4 @@ Note That nowhere lacks some fields present in other floors, andhas generally we
 
 ## Skully Weapon Data
 
-See [Skully Weapom](Skully-Weapon)  
+See [Skully Weapon](Skully-Weapon)  
