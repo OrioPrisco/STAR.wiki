@@ -69,7 +69,7 @@ The amount of times your bullet can bounce on walls.
 
 ## Static
 
-if non zero, shooting an enemy will create arc of electricity with a nearby enemy.  
+If non zero, shooting an enemy will create arc of electricity with a nearby enemy.  
 
 ## Velocity Mod
 
