@@ -1,7 +1,7 @@
 This file covers what Variables inside of the the gamesave.d13 savefile do.
 
-Many values are not yet known, It is not recommended you modify those as the effects are uknown and can modify your permanent gamesave, It has happened before.  
-Especially do not mess with the first few lines, those DEFINITELY affect your permanent save.  
+Many values are not yet known, It is not recommended you modify those as the effects are uknown and can modify your permanent savedata, It has happened before.  
+Especially do not mess with the first few lines, those DEFINITELY affect your permanent savedata.  
 It is HIGHLY recommended you backup your savedata and that you do not load gamesaves from previous runs or other people.  
 
 # The Schema of the Databse
