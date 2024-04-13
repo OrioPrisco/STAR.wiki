@@ -65,7 +65,7 @@ intended values are `spr_props[1-6/temple]` with 1 being excavations
 The [sprites](Data-types#sprite) to use for exhaust block, also known as fire blocks.  
 intended values are `spr_fireblock[1-6/temple]` with 1 being excavations  
 
-# Decal up & down
+## Decal up & down
 
 The [sprites](Data-types#sprite) to use for decorations (candles, skulls, chains ...)  
 intended values are `spr_decal_[up/down][1-4/temple]` with 1 being excavations  
