@@ -27,7 +27,7 @@ The strength of the homing ffect applied to your bullets.
 
 ## Thunder cd
 
-The frequency at which you shoot additinal thunderhead shots.  
+The frequency at which you shoot additional thunderhead shots.  
 
 ## Sprite
 
