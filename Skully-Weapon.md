@@ -42,7 +42,7 @@ Negative numbers make you reload instantly.
 
 ## Sound
 
-The sound tomake when shooting
+The sound that your weapon will make everytime you shoot.  
 
 ## Spread
 
