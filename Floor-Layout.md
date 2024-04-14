@@ -176,7 +176,7 @@ If set to true, there is a chance a Shop will spawn on the generated floor.
   
 The list of bosses the floor is going to use to spawn the boss.  
 Each list has the respective boss of a floor.   
-Bosslist\_3 has Fish, Devourer, ArmorTac and Leviathan  for example.  
+Bosslist\_3 has Fish, Devourer, ArmorTac and Ice Wyrm  for example.  
   
   
 Goes from bosslist\_1 min to bosslist\_6 max.  
