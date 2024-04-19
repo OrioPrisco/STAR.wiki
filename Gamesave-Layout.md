@@ -301,7 +301,7 @@ If true the floor's starting room will spawn the gun stored in the renegade weap
 
 Changes the floor's starting room if [Renegade Weapon deal active](#renegade-weapon-deal-active) is true.  
 `248` Is the normal starting room.  
-You can use other values but results are very unstanle and will probably crash.  
+You can use other values but results are very unstable and will probably crash.  
 
 ## Renegade Weapon fields
 
