@@ -37,10 +37,19 @@ The Score.
 
 The debris multiplier.  
 
+## Max Multiplier
+
+The maximum the multiplier can reach.  
+If lower than your multiplier, you will slowly lose multiplier as you scrap fools.  
+
 ## Bomb charges
 
 The amount of bombs you have, divided by 3.  
 You need to complete 3 rooms to gain a bomb, so 1 represents 1/3 of a bomb.  
+
+## Max bomb charges
+
+The maximum amount of bombs you can replenish, also divided by 3.  
 
 ## Bombs
 
@@ -100,6 +109,22 @@ Goes from 0 to Max Ammo.
 The amount of max ammo.  
 500 means 100%, it is the default max amount.  
 
+## Quickening revive
+
+A [Boolean](Data-types#boolean)  
+Whether you can still be revived by quickening.  
+You do not need the quickening upgrade for this to function.  
+
+## Key
+
+A [Boolean](Data-types#boolean)  
+Whether you kep the key from the last floor to salvage it, or not.  
+
+## Scrap Runner meter
+
+How full the scrap runner meter is.  
+2000 is a full bar, higher gives you more time before it depletes.  
+
 ## Active item
 
 An [enum](Data-types#enum)  
@@ -120,6 +145,11 @@ Enables using Active items and gaining charge from finishing rooms.
 Enables Opening shortcuts/secret rooms with item charges.  
 Does not change available upgrades.  
 Does not Disable bombs.  
+
+## Beat Bloke
+
+A [Boolean](Data-types#boolean)  
+Setting this to 1 will give Bloke the alternate sprite with bandages on their head.
 
 ## Time
 
@@ -248,6 +278,11 @@ The amount of ammo consumed by shooting your weapon.
 A value of 1 will give you 500 shots at 100% ammo multiplier.  
 The peashooter doesn't use this field, and it's default value is 0, which you can leave as is, but it will give you infinite ammo and have some odd interactions, notably with crates.  
 
+## Laser duration
+
+Controls how long the laser weapon lasts.  
+The total damage stays roughly the same, but it is evenly distributed along the entire duration.  
+The default value id 20.  
 
 ## Projectile Speed
 
@@ -258,6 +293,11 @@ Applies to the peashooter as well.
 
 The amount of frames you need to wait to shoot again.  
 Applies to the peashooter as well.  
+
+## Razors
+
+The number of razors.  
+Only works with the razor weapon.  
 
 ## Clip size
 
@@ -291,6 +331,11 @@ If Higher than the actual count, the info screen will crash rendering a nonexist
 A list of [enums](Data-types#enum)  
 The keywords you can obtain by using a keyword stone.  
 If a keyword stone tries to present a choice and this list is empty, the game will crash !  
+
+## Shield
+
+A [Boolean](Data-types#boolean)  
+Whether you have a shield or not.  
 
 ## Renegade Weapon deal active
 
