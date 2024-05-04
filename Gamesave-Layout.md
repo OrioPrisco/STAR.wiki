@@ -301,8 +301,11 @@ Only works with the razor weapon.
 
 ## Clip size
 
-The amount of shots you can take before needing to reload.  
-Applies to the peashooter as well.  
+The amount of shots you can take before needing to reload when using the revolver.  
+
+## Charge Clip size
+
+The amount of shots you can take before needing to reload when using the charge weapon.  
 
 ## Blessing/curse
 
